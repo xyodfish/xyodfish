@@ -22,9 +22,9 @@
 
 | **H2 AnyBody** | **H2 Metatron** |
 | --- | --- |
-| [![五点目标下的站立、抬手与迈步](media/anybody.jpg)](https://cdn.jsdelivr.net/gh/xyodfish/h2-anybody@92fcaf1/docs/media/h2-anybody-showcase.mp4) | [![9k 五点策略的十段动作](media/metatron.jpg)](https://cdn.jsdelivr.net/gh/xyodfish/h2-metatron@3353d45/docs/media/h2-metatron-showcase.mp4) |
+| [![五点目标下的站立、抬手与迈步](media/anybody.jpg)](https://cdn.jsdelivr.net/gh/xyodfish/h2-anybody@bff2fc37f238/docs/media/h2-anybody-showcase.mp4) | [![9k 五点策略的十段动作](media/metatron.jpg)](https://cdn.jsdelivr.net/gh/xyodfish/h2-metatron@c973b3803d9f/docs/media/h2-metatron-showcase.mp4) |
 | 五点目标下的站立、抬手与迈步 | 9k 五点策略的十段动作 |
-| [▶ 18 s](https://cdn.jsdelivr.net/gh/xyodfish/h2-anybody@92fcaf1/docs/media/h2-anybody-showcase.mp4) · [源码](https://github.com/xyodfish/h2-anybody) | [▶ 40 s](https://cdn.jsdelivr.net/gh/xyodfish/h2-metatron@3353d45/docs/media/h2-metatron-showcase.mp4) · [源码](https://github.com/xyodfish/h2-metatron) |
+| [▶ 18 s](https://cdn.jsdelivr.net/gh/xyodfish/h2-anybody@bff2fc37f238/docs/media/h2-anybody-showcase.mp4) · [源码](https://github.com/xyodfish/h2-anybody) | [▶ 40 s](https://cdn.jsdelivr.net/gh/xyodfish/h2-metatron@c973b3803d9f/docs/media/h2-metatron-showcase.mp4) · [源码](https://github.com/xyodfish/h2-metatron) |
 
 **AnyBody** 先蒸馏全身教师，再训练五点学生，最后用可微世界模型学习动作修正。固定起点的 3 秒仿真中，加入修正后，站立饮水的五点平均位置误差从 21.8 cm 降到 7.1 cm，直行仅从 23.8 cm 变为 23.7 cm。
 

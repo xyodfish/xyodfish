@@ -22,9 +22,9 @@ Targets for the pelvis, hands and feet leave the robot to choose how to bend its
 
 | **H2 AnyBody** | **H2 Metatron** |
 | --- | --- |
-| [![Standing, reaching and stepping with five targets](media/anybody.jpg)](https://cdn.jsdelivr.net/gh/xyodfish/h2-anybody@92fcaf1/docs/media/h2-anybody-showcase.mp4) | [![Ten motions from the 9k five-point policy](media/metatron.jpg)](https://cdn.jsdelivr.net/gh/xyodfish/h2-metatron@3353d45/docs/media/h2-metatron-showcase.mp4) |
+| [![Standing, reaching and stepping with five targets](media/anybody.jpg)](https://cdn.jsdelivr.net/gh/xyodfish/h2-anybody@bff2fc37f238/docs/media/h2-anybody-showcase.mp4) | [![Ten motions from the 9k five-point policy](media/metatron.jpg)](https://cdn.jsdelivr.net/gh/xyodfish/h2-metatron@c973b3803d9f/docs/media/h2-metatron-showcase.mp4) |
 | Standing, reaching and stepping with five targets | Ten motions from the 9k five-point policy |
-| [▶ 18 s](https://cdn.jsdelivr.net/gh/xyodfish/h2-anybody@92fcaf1/docs/media/h2-anybody-showcase.mp4) · [Code](https://github.com/xyodfish/h2-anybody) | [▶ 40 s](https://cdn.jsdelivr.net/gh/xyodfish/h2-metatron@3353d45/docs/media/h2-metatron-showcase.mp4) · [Code](https://github.com/xyodfish/h2-metatron) |
+| [▶ 18 s](https://cdn.jsdelivr.net/gh/xyodfish/h2-anybody@bff2fc37f238/docs/media/h2-anybody-showcase.mp4) · [Code](https://github.com/xyodfish/h2-anybody) | [▶ 40 s](https://cdn.jsdelivr.net/gh/xyodfish/h2-metatron@c973b3803d9f/docs/media/h2-metatron-showcase.mp4) · [Code](https://github.com/xyodfish/h2-metatron) |
 
 **AnyBody** distills full-body teachers, trains a five-point student, then learns action corrections in a differentiable world model. In fixed-start three-second rollouts, the correction reduced mean five-point error from 21.8 to 7.1 cm for a standing drinking gesture. Straight walking changed only from 23.8 to 23.7 cm.
 
