@@ -10,9 +10,9 @@ Both policies run at 50 Hz in closed-loop MuJoCo simulation. Purple shows the re
 
 | **G1 TCN · Vdes = 0** | **H2 GMT** |
 | --- | --- |
-| [![Dance footwork, a walking turn and a standing stretch](media/g1-gmt.jpg)](https://xyodfish.github.io/media/g1-gmt-showcase.mp4?v=tcn81999) | [![Overhand throwing, backward walking and jumping](media/h2-gmt.jpg)](https://xyodfish.github.io/media/h2-gmt-showcase.mp4) |
+| [![Dance footwork, a walking turn and a standing stretch](media/g1-gmt.jpg)](https://xyodfish.github.io/media/g1-gmt-showcase.mp4?v=25bad5fc98d8) | [![Overhand throwing, backward walking and jumping](media/h2-gmt.jpg)](https://xyodfish.github.io/media/h2-gmt-showcase.mp4) |
 | Dance footwork, a walking turn and a standing stretch | Overhand throwing, backward walking and jumping |
-| [▶ 36 s](https://xyodfish.github.io/media/g1-gmt-showcase.mp4?v=tcn81999) · [Code](https://github.com/xyodfish/g1-gmt-impl) | [▶ 35 s](https://xyodfish.github.io/media/h2-gmt-showcase.mp4) · [Code](https://github.com/xyodfish/h2-gmt-impl) |
+| [▶ 36 s](https://xyodfish.github.io/media/g1-gmt-showcase.mp4?v=25bad5fc98d8) · [Code](https://github.com/xyodfish/g1-gmt-impl) | [▶ 35 s](https://xyodfish.github.io/media/h2-gmt-showcase.mp4) · [Code](https://github.com/xyodfish/h2-gmt-impl) |
 
 **G1** uses temporal convolutions over proprioceptive history to track a full-body reference. The replay uses checkpoint 81,999 with zero desired velocity in the joint PD controller. Six clips were selected from 20 held-out motions. **H2** uses temporal convolutions over ten frames of robot state and references up to 0.4 seconds ahead to predict 31 joint position corrections. The replay uses the 276.5k checkpoint.
 
