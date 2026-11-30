@@ -21,6 +21,12 @@ My work focuses on turning robotics algorithms and ideas into usable software sy
 
 ### 🌟 Featured Projects
 
+#### [G1 RGMT 93k](https://github.com/xyodfish/g1-gmt-impl)
+A causal Transformer combines motion references and proprioceptive history to control 29 joints at 50 Hz. [Watch six tracking clips](https://xyodfish.github.io/en/work/g1-motion-tracking/)
+
+#### [H2 GMT 276.5k](https://github.com/xyodfish/h2-gmt-impl)
+A temporal convolutional network combines ten frames of proprioception with future references to predict position corrections for 31 joints. [Watch six tracking clips](https://xyodfish.github.io/en/work/h2-motion-tracking/)
+
 #### 🎭 [PUPPET](https://github.com/xyodfish/PUPPET)
 **Primitive-based Unified Platform for Pluggable Embodied Teleoperation**  
 A unified teleoperation framework for embodied robots, with support for control primitives, orchestration, retargeting, and backend execution.
@@ -76,6 +82,12 @@ I like building robotic systems that are not only algorithmically meaningful, bu
 - 🛠️ 面向工程落地的机器人软件架构
 
 ### 🌟 代表项目
+
+#### [G1 RGMT 93k](https://github.com/xyodfish/g1-gmt-impl)
+因果 Transformer 结合全身参考与本体历史，以 50 Hz 控制 29 个关节。 [观看六段跟踪回放](https://xyodfish.github.io/work/g1-motion-tracking/)
+
+#### [H2 GMT 276.5k](https://github.com/xyodfish/h2-gmt-impl)
+时间卷积网络结合 10 帧本体历史与未来参考，输出 31 个关节的位置修正。 [观看六段跟踪回放](https://xyodfish.github.io/work/h2-motion-tracking/)
 
 #### 🎭 [PUPPET](https://github.com/xyodfish/PUPPET)
 **Primitive-based Unified Platform for Pluggable Embodied Teleoperation**  
