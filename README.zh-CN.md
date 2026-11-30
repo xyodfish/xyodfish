@@ -8,13 +8,13 @@
 
 这两套策略都以 50 Hz 在 MuJoCo 中闭环运行。紫色是输入参考，原色是策略控制的机器人。点封面可以看同一套权重连续展示六种动作。
 
-| **G1 RGMT** | **H2 GMT** |
+| **G1 TCN · Vdes = 0** | **H2 GMT** |
 | --- | --- |
-| [![舞步、行走转向与站立拉伸](media/g1-gmt.jpg)](https://xyodfish.github.io/media/g1-gmt-showcase.mp4) | [![过肩投掷、倒走与纵跳](media/h2-gmt.jpg)](https://xyodfish.github.io/media/h2-gmt-showcase.mp4) |
+| [![舞步、行走转向与站立拉伸](media/g1-gmt.jpg)](https://xyodfish.github.io/media/g1-gmt-showcase.mp4?v=tcn81999) | [![过肩投掷、倒走与纵跳](media/h2-gmt.jpg)](https://xyodfish.github.io/media/h2-gmt-showcase.mp4) |
 | 舞步、行走转向与站立拉伸 | 过肩投掷、倒走与纵跳 |
-| [▶ 36 s](https://xyodfish.github.io/media/g1-gmt-showcase.mp4) · [源码](https://github.com/xyodfish/g1-gmt-impl) | [▶ 35 s](https://xyodfish.github.io/media/h2-gmt-showcase.mp4) · [源码](https://github.com/xyodfish/h2-gmt-impl) |
+| [▶ 36 s](https://xyodfish.github.io/media/g1-gmt-showcase.mp4?v=tcn81999) · [源码](https://github.com/xyodfish/g1-gmt-impl) | [▶ 35 s](https://xyodfish.github.io/media/h2-gmt-showcase.mp4) · [源码](https://github.com/xyodfish/h2-gmt-impl) |
 
-**G1** 用因果 Transformer 将近期本体状态与动作参考结合，控制 29 个关节。93k 视频从 20 条固定留出动作中选了 6 条。**H2** 用时间卷积读取 10 帧本体历史，结合最远 0.4 秒的未来参考，预测 31 个关节的位置修正。视频使用 276.5k 权重。
+**G1** 用时间卷积编码本体历史，跟随全身参考。视频使用 81,999 轮权重，关节 PD 的目标速度设为零；六段展示选自 20 条固定留出动作。**H2** 用时间卷积读取 10 帧本体历史，结合最远 0.4 秒的未来参考，预测 31 个关节的位置修正。视频使用 276.5k 权重。
 
 ## 只给骨盆、双手和双脚，其他关节怎么办？
 
